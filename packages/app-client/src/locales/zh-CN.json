@@ -1,0 +1,637 @@
+{
+  "app": {
+    "title": "随手记",
+    "description": "发送私密、安全的笔记"
+  },
+  "insecureContextWarning": {
+    "description": "您的连接不安全，应用必须通过 HTTPS 提供才能正常工作，否则将无法创建或查看笔记。",
+    "learn-more": "了解更多"
+  },
+  "navbar": {
+    "new-note": "新建笔记",
+    "github": "GitHub",
+    "language": "语言",
+    "github-repository": "GitHub 仓库",
+    "documentation": "文档",
+    "change-theme": "更改主题",
+    "menu-icon": "菜单图标",
+    "change-language": "更改语言",
+    "theme": {
+      "theme": "主题",
+      "light-mode": "浅色模式",
+      "dark-mode": "深色模式",
+      "system-mode": "跟随系统"
+    },
+    "settings": {
+      "documentation": "文档",
+      "report-bug": "报告错误",
+      "logout": "登出"
+    },
+    "notepad": "记事本"
+  },
+  "footer": {
+    "source-code": "源代码：",
+    "github": "GitHub",
+    "based-on": "基于"
+  },
+  "login": {
+    "title": "登录",
+    "description": "登录后才能新建笔记和分享。",
+    "password": "密码",
+    "submit": "登录",
+    "errors": {
+      "unknown": "发生未知错误，稍后再试。",
+      "invalid-credentials": "用户名或密码不对。"
+    },
+    "footer": [
+      "没有账号？",
+      "请联系管理员添加。"
+    ],
+    "username": "用户名"
+  },
+  "create": {
+    "errors": {
+      "empty-note": "请输入笔记内容或附加文件。",
+      "rate-limit": "已超出创建笔记的速率限制，请稍后重试。",
+      "too-large": "笔记内容和附件过大，请减小大小后重试。",
+      "unauthorized": "您没有创建笔记的权限，请登录后重试。",
+      "api-not-found": "未找到 API 端点，服务器可能未正确配置。",
+      "unknown": "创建笔记时发生错误，请重试。"
+    },
+    "share": {
+      "button": "分享笔记",
+      "title": "共享笔记",
+      "description": "有一条分享给您的笔记。"
+    },
+    "settings": {
+      "placeholder": "在此输入您的笔记内容...",
+      "password": {
+        "label": "笔记密码",
+        "placeholder": "密码...",
+        "hide-password": "隐藏密码",
+        "show-password": "显示密码",
+        "generate-random-password": "生成随机密码"
+      },
+      "expiration": "过期时间",
+      "no-expiration": "永不过期",
+      "delays": {
+        "1h": "1 小时",
+        "1d": "1 天",
+        "1w": "1 周",
+        "1m": "1 个月"
+      },
+      "delete-after-reading": {
+        "label": "阅后即焚",
+        "description": "阅读后删除笔记"
+      },
+      "attach-files": "附加文件",
+      "drop-files": {
+        "title": "将文件拖到这里",
+        "description": "将文件拖放到这里以附加到笔记"
+      },
+      "create": "创建笔记",
+      "creating": "正在创建笔记..."
+    },
+    "success": {
+      "title": "笔记创建成功",
+      "description": "您的笔记已创建，您现在可以使用以下链接分享它。",
+      "with-deletion": "阅读后笔记将被删除。",
+      "copy-link": "复制链接",
+      "copy-success": "链接已复制"
+    },
+    "qr-code": {
+      "title": "在手机上分享此笔记",
+      "description": "您可以扫描此二维码以查看笔记，或导出二维码图像以与他人分享。",
+      "export": "导出二维码",
+      "download-svg": "下载为 SVG 格式",
+      "download-png": "下载为 PNG 格式",
+      "download-success": "二维码已下载",
+      "copy-svg": "复制 SVG 代码",
+      "copy-success": "SVG 代码已复制到剪贴板"
+    }
+  },
+  "view": {
+    "loading": "加载笔记中...",
+    "note-content": "笔记内容",
+    "assets": {
+      "download": "下载",
+      "download-all": "下载所有文件",
+      "heading-multiple": "{{ count }} 个文件已被附加到此笔记",
+      "heading-single": "1 个文件已被附加到此笔记"
+    },
+    "request-password": {
+      "description": "这条笔记受密码保护，请输入密码以解锁。",
+      "form": {
+        "label": "密码",
+        "placeholder": "笔记密码...",
+        "unlock-button": "解锁笔记",
+        "invalid": "您输入的密码无效或笔记 URL 不正确。"
+      }
+    },
+    "warn-for-note-deletion": {
+      "title": "此笔记将被删除",
+      "description": "此笔记已配置为阅后即焚。显示笔记后，它将被永久删除且无法恢复。",
+      "confirm": "已知晓，显示笔记"
+    },
+    "error": {
+      "invalid-url": {
+        "title": "无效的笔记 URL",
+        "description": "此笔记 URL 无效，请确保您使用的是正确的 URL。"
+      },
+      "rate-limit": {
+        "title": "超出速率限制",
+        "description": "已超出获取笔记的速率限制，请稍后再试。"
+      },
+      "unauthorized": {
+        "title": "未授权",
+        "description": "此笔记是私密的，需要登录才能查看。",
+        "button": "登录"
+      },
+      "note-not-found": {
+        "title": "未找到笔记",
+        "description": "此笔记不存在、已过期或已被删除。"
+      },
+      "fetch-error": {
+        "title": "发生错误",
+        "description": "获取笔记时发生错误，请稍后再试。"
+      },
+      "decryption": {
+        "title": "发生错误",
+        "description": "解密笔记时发生错误，URL 可能无效。"
+      }
+    }
+  },
+  "copy": {
+    "label": "复制到剪贴板",
+    "success": "已复制！"
+  },
+  "pad": {
+    "content": "笔记内容",
+    "placeholder": "直接开始写，会自动保存。\n敏感内容请先设置密码再写。",
+    "copied": "网址已复制",
+    "copy-error": "复制失败，请从地址栏复制",
+    "change-error": "没有更改成功，请重试",
+    "delete-confirm": "确定删除“{{ name }}”吗？删除后无法恢复。",
+    "visibility": {
+      "open": "开放：知道网址的人都能看和改",
+      "encrypted": "已加密：需要密码"
+    },
+    "status": {
+      "new": "新笔记",
+      "typing": "正在输入…",
+      "saving": "正在保存…",
+      "saved": "已保存",
+      "synced": "已同步其他设备的修改",
+      "retrying": "未保存，正在重试…",
+      "unsaved": "未保存",
+      "deleted": "已删除",
+      "offline": "离线，已存在本机"
+    },
+    "menu": {
+      "label": "菜单",
+      "new": "新建笔记",
+      "copy": "复制网址",
+      "expiration": "保留时间",
+      "lock": "在此设备上锁定",
+      "delete": "删除",
+      "share": "一次性分享",
+      "admin": "全部笔记",
+      "logout": "退出登录（{{ username }}）",
+      "read-link": "只读链接",
+      "history": "历史版本"
+    },
+    "expiration": {
+      "never": "永久保留",
+      "custom": "自定义…",
+      "until": "{{ date }} 到期",
+      "days": "{{ days }} 天未修改后删除"
+    },
+    "password": {
+      "label": "密码",
+      "set": "设置密码",
+      "change": "修改密码",
+      "manage": "密码",
+      "new": "新密码",
+      "confirm": "再输一遍",
+      "remove": "取消密码",
+      "cancel": "关闭",
+      "save": "保存",
+      "saving": "正在加密…",
+      "description": "笔记会在浏览器里加密，凭密码可在任何设备打开。",
+      "success": "密码已保存",
+      "removed": "密码已取消，笔记现在是开放的",
+      "remove-confirm": "取消密码后，知道网址的人都能看和改这篇笔记。",
+      "too-short": "至少需要 {{ length }} 个字符。",
+      "too-long": "密码太长了。",
+      "mismatch": "两次输入的密码不一样。",
+      "error": "密码没有更改成功，请重试。",
+      "admin-required": "请先打开管理页，设置管理员密码。",
+      "https-required": "加密功能只能在 HTTPS 或 localhost 下使用。",
+      "keep": "保留密码"
+    },
+    "unlock": {
+      "title": "这篇笔记已加密",
+      "description": "内容在浏览器里解密，密码不会发给服务器。",
+      "remember": "在此设备上记住",
+      "submit": "打开",
+      "loading": "正在打开…",
+      "wrong-password": "密码不对。",
+      "too-many-attempts": "尝试次数太多，请稍后再试。",
+      "error": "打开失败，请重试。",
+      "remember-days": "在此设备上记住 {{ days }} 天"
+    },
+    "unreachable": {
+      "title": "连不上服务器",
+      "description": "请检查网络后重试。",
+      "retry": "重试"
+    },
+    "notices": {
+      "conflict": "这篇笔记在别处也被修改了，要保留哪一份？",
+      "keep-mine": "保留我的",
+      "keep-theirs": "用别处的",
+      "locked-elsewhere": "密码已在别处更改，最近的修改没有保存。请先复制内容，再重新打开。",
+      "reopen": "重新打开",
+      "login-required": "登录后才能新建笔记，这里写的内容不会保存。",
+      "login": "登录",
+      "too-large": "内容太长，无法保存，请删减。",
+      "deleted-elsewhere": "这篇笔记已被删除或已过期，继续编辑会重新创建。",
+      "banned": "你的 IP 已被限制，无法保存，请先复制内容。",
+      "admin-only": "只有管理员能新建笔记，这里写的内容不会保存。",
+      "admin-login": "管理员登录",
+      "password-required": "新笔记需要先设置密码才会保存。",
+      "sharing-disabled": "一次性分享已关闭。"
+    },
+    "loading": "正在打开…",
+    "custom-expiration": {
+      "title": "自定义到期时间",
+      "description": "笔记会在 {{ date }} 删除，期间修改也不会延后。",
+      "time": "时间",
+      "no-time": "请填写时间。",
+      "past": "请选择以后的时间。",
+      "success": "到期时间已保存"
+    },
+    "forbidden": {
+      "title": "无法打开",
+      "description": "你的 IP 已被限制，不能查看笔记。"
+    },
+    "delete-dialog": {
+      "title": "删除笔记",
+      "cancel": "取消"
+    },
+    "trash-confirm": "确定删除“{{ name }}”吗？{{ days }} 天内管理员可以从回收站恢复。",
+    "history": {
+      "title": "历史版本",
+      "description": "写作时大约每 5 分钟保留一版。恢复后如果后悔，还能从这里换回来。",
+      "empty": "还没有旧版本。",
+      "select": "选一个版本查看内容。",
+      "loading": "正在打开…",
+      "error": "打不开这个版本。",
+      "load-error": "历史版本读取失败，请重试。",
+      "restore": "恢复这个版本",
+      "restored": "已恢复",
+      "restore-error": "当前内容还没保存，等保存后再试。",
+      "close": "关闭",
+      "empty-content": "空白"
+    },
+    "read-link": {
+      "title": "只读链接",
+      "description": "拿到链接的人能看到这篇笔记和以后的修改，但不能改。",
+      "encrypted": "链接里带着钥匙，不用密码就能打开。修改密码后，链接会失效。",
+      "open": "这篇笔记是开放的，知道原网址的人仍然能改。",
+      "create": "生成链接",
+      "copy": "复制",
+      "copied": "链接已复制",
+      "remove": "停用链接",
+      "removed": "链接已停用",
+      "error": "没有成功，请重试。",
+      "close": "关闭",
+      "url": "网址"
+    },
+    "read": {
+      "badge": "只读",
+      "missing-title": "这个链接已失效",
+      "missing": "笔记已被删除，或者链接已停用。",
+      "key-title": "这个链接不完整",
+      "key": "网址里 # 后面的部分缺失或不对，请让对方重新发一次完整链接。"
+    }
+  },
+  "admin": {
+    "title": "全部笔记",
+    "loading": "请稍候…",
+    "logout": "退出",
+    "never": "永久",
+    "yes": "是",
+    "no": "否",
+    "delete": "删除",
+    "setup": {
+      "title": "创建管理员账号",
+      "description": "第一个账号就是管理员，能打开所有笔记，也能查看所有密码。如果忘记密码，加密笔记仍可用各自的密码打开。",
+      "code": "设置码（在服务器日志里）",
+      "submit": "保存"
+    },
+    "login": {
+      "title": "管理员",
+      "description": "用管理员账号登录，查看全部笔记。"
+    },
+    "columns": {
+      "name": "名字",
+      "password": "密码",
+      "updated": "修改时间",
+      "size": "大小",
+      "expiration": "过期时间",
+      "actions": "操作",
+      "content": "内容",
+      "ip": "创建者 IP"
+    },
+    "pads": {
+      "title": "笔记",
+      "search": "按名字搜索",
+      "empty": "还没有笔记。",
+      "no-match": "没有找到这个名字。",
+      "no-password": "无",
+      "unknown-password": "未知",
+      "show-password": "显示密码",
+      "hide-password": "隐藏密码",
+      "no-preview": "下次修改后显示",
+      "empty-content": "空白",
+      "unknown-ip": "未知",
+      "only-ip": "只看 {{ range }}",
+      "page": "第 {{ page }} / {{ pageCount }} 页，共 {{ total }} 篇",
+      "previous": "上一页",
+      "next": "下一页"
+    },
+    "shares": {
+      "title": "一次性分享",
+      "description": "这里看不到内容，因为钥匙只在链接里。",
+      "empty": "没有分享。",
+      "delete-after-reading": "阅后删除",
+      "delete-confirm": "确定删除这条分享吗？删除后链接会失效，无法恢复。",
+      "delete-title": "删除分享"
+    },
+    "errors": {
+      "wrong-setup-code": "设置码不对。",
+      "already-configured": "管理员密码已设置过，请刷新页面。",
+      "too-many-attempts": "尝试次数太多，请稍后再试。",
+      "unreadable": "无法读取这个密码。",
+      "unknown": "出错了，请重试。"
+    },
+    "access": {
+      "title": "IP 管理",
+      "your-ip": "你当前的 IP：{{ ip }}",
+      "proxy-warning": "这是内网地址。如果你和服务器不在同一个网络，说明前面有反向代理，请让它传 X-Forwarded-For（写法见 README），否则所有访客都会显示成这个地址。内网地址不会被自动封禁。",
+      "ban-title": "已封禁的 IP",
+      "ban-description": "被封禁后不能新建笔记和一次性分享，对已有笔记的限制可以在设置里选。单个地址会按设置里的网段封禁（IPv4 /{{ ipv4 }}，IPv6 /{{ ipv6 }}）。",
+      "range": "IP 地址",
+      "range-placeholder": "1.2.3.4、1.2.3.0/24 或 2001:db8::1",
+      "duration": "封禁时长",
+      "durations": {
+        "forever": "永久",
+        "1h": "1 小时",
+        "1d": "1 天",
+        "1w": "7 天",
+        "1m": "30 天"
+      },
+      "ban": "封禁",
+      "banned": "已封禁 {{ range }}",
+      "unban": "解封",
+      "is-banned": "已封禁",
+      "invalid-range": "地址格式不对，或者范围太大。",
+      "no-bans": "没有封禁任何 IP。",
+      "reason": "原因",
+      "reasons": {
+        "manual": "手动封禁",
+        "auto": "新建过多"
+      },
+      "since": "封禁时间",
+      "until": "解封时间",
+      "creators-title": "谁创建了笔记",
+      "pad-count": "笔记数",
+      "last-creation": "最近新建",
+      "show-pads": "查看笔记"
+    },
+    "settings": {
+      "title": "设置",
+      "save": "保存",
+      "saved": "设置已保存",
+      "unsaved": "有修改还没保存",
+      "sections": {
+        "writing": "写作界面",
+        "notes": "笔记",
+        "security": "安全",
+        "ip": "IP 封禁",
+        "admin": "管理页",
+        "site": "网站和分享",
+        "custom": "自定义",
+        "backup": "备份"
+      },
+      "editorMargin": "正文两边留白（像素）",
+      "editorMaxWidth": "正文最大宽度（像素）",
+      "editorFontSize": "字号（像素）",
+      "editorLineHeight": "行距（倍）",
+      "editorPlaceholder": "空白笔记里的提示文字",
+      "defaultTtlDays": "新笔记默认保留几天",
+      "ttlOptionsDays": "“保留时间”菜单里的天数",
+      "randomNameLength": "随机名字的长度",
+      "homePadName": "打开首页时进入的笔记",
+      "maxContentLength": "单篇内容上限（字符）",
+      "saveDelayMs": "停止输入多久后保存（毫秒）",
+      "pollIntervalSeconds": "多久检查一次其他设备的修改（秒）",
+      "creationAccess": "谁能新建笔记和分享",
+      "isPasswordRequired": "新笔记必须设置密码",
+      "minPasswordLength": "笔记密码最少几位",
+      "maxFailedAttempts": "最多输错密码几次",
+      "failedAttemptsWindowMinutes": "输错次数的统计时间（分钟）",
+      "rememberDays": "“在此设备上记住”保留几天",
+      "autoLockMinutes": "闲置多久后自动锁定（分钟）",
+      "isAutoBanEnabled": "自动封禁",
+      "autoBanMaxCreations": "最多新建数量",
+      "autoBanWindowMinutes": "统计时间（分钟）",
+      "autoBanDurationMinutes": "封禁时长（分钟）",
+      "ipv4PrefixLength": "IPv4 封禁网段（前缀长度）",
+      "ipv6PrefixLength": "IPv6 封禁网段（前缀长度）",
+      "bannedIpAccess": "被封禁的 IP 对已有笔记",
+      "allowedIpRanges": "永不封禁的 IP（每行一个）",
+      "adminPageSize": "每页显示几篇",
+      "adminSort": "默认排序",
+      "previewLength": "内容预览的字数",
+      "adminSessionHours": "管理员登录保持时间（小时）",
+      "siteName": "网站名称",
+      "siteDescription": "网站简介",
+      "isSharingEnabled": "开启一次性分享",
+      "shareTtlSeconds": "分享的默认有效期",
+      "isShareDeletedAfterReading": "分享默认阅后即焚",
+      "isShareNoExpirationAllowed": "允许分享不过期",
+      "maxShareSizeMb": "单个分享的大小上限（MB）",
+      "hints": {
+        "editorMaxWidth": "留空时跟随浏览器宽度；填写后不超过这个宽度并居中。",
+        "editorLineHeight": "1 到 3 之间，数字越大行与行越远。",
+        "defaultTtlDays": "从最后一次修改算起，每篇笔记仍可单独改。已有的笔记不受影响。",
+        "ttlOptionsDays": "用逗号隔开，最多 10 个，每个 1 到 365 天。永久和自定义始终可选。",
+        "randomNameLength": "名字越长越难被别人猜到。",
+        "homePadName": "填笔记的名字。留空就每次新建一篇。填写后，“新建笔记”按钮仍会新建。",
+        "maxContentLength": "加密笔记按加密后的长度算，大约是原文的 1.4 倍，中文更长。",
+        "creationAccess": "“登录用户”指你在“用户”里添加的账号。不管选哪个，其他人都能打开和修改已有的开放笔记。",
+        "isPasswordRequired": "设好密码前内容不会发给服务器。已有的开放笔记不受影响，命令行不能再新建。",
+        "minPasswordLength": "只影响以后设置的密码，已有的密码照常可用。太短的密码容易被猜到。",
+        "failedAttemptsWindowMinutes": "在这段时间内输错太多次，就要等一会儿才能再试。登录账号更严格：第一次锁 15 分钟，之后每次加倍，最长一天。",
+        "autoLockMinutes": "只锁用密码打开的笔记。已在设备上记住的，以及你登录管理员后打开的，不会锁。",
+        "isAutoBanEnabled": "同一个 IP 在统计时间内新建的笔记和分享超过上限，就会在一段时间内禁止新建。你登录管理员时不受限制。",
+        "ipv6PrefixLength": "数字越小，一起统计和封禁的地址越多。IPv4 填 32 只封单个地址，填 24 会封整个 1.2.3.x。IPv6 的 64 通常对应一户人家。",
+        "allowedIpRanges": "支持 IPv4、IPv6 和网段。名单里的地址不会被自动或手动封禁。",
+        "previewLength": "列表里放不下时会截断，鼠标停在上面可以看全。加密笔记增加字数后，要下次修改才会变长。",
+        "adminSessionHours": "新的保持时间从下次登录开始生效。",
+        "siteDescription": "会显示在浏览器标签页的标题里。名称和简介刷新页面后生效。",
+        "isSharingEnabled": "关闭后不能新建分享，已经发出去的链接仍能打开。",
+        "maxShareSizeMb": "包括附件，按加密后的大小算，大约是原文件的 1.4 倍。用了 nginx 时，还要把它的 client_max_body_size 调到不小于这个数。",
+        "userSessionDays": "新的保持时间从下次登录开始生效。",
+        "customHead": "加到网页头部的 HTML、CSS 或 JavaScript。CSS 要写在 <style> 里，JavaScript 要写在 <script> 里。刷新页面后生效。",
+        "customBody": "加到网页底部的内容，格式同上。",
+        "maxVersions": "超过后先清理较旧的版本，越旧的留得越稀。填 0 就不保留。",
+        "trashDays": "填 0 会直接删除，无法恢复，已在回收站里的也会清掉。"
+      },
+      "empty": {
+        "editorMaxWidth": "跟随浏览器",
+        "defaultTtlDays": "永久",
+        "rememberDays": "一直保留",
+        "autoLockMinutes": "不锁定",
+        "homePadName": "每次新建",
+        "siteName": "随手记",
+        "siteDescription": "打开就写，可加密"
+      },
+      "invalid": {
+        "ttlOptionsDays": "请填 1 到 365 的整数，最多 10 个。",
+        "homePadName": "名字只能用字母、数字、- 和 _，且不能是系统保留的名字。",
+        "allowedIpRanges": "永不封禁的 IP 里有格式不对的地址，或者范围太大。"
+      },
+      "options": {
+        "creationAccess": {
+          "everyone": "所有人",
+          "users": "登录用户",
+          "admin": "只有管理员"
+        },
+        "bannedIpAccess": {
+          "edit": "可以查看和修改",
+          "read": "只能查看",
+          "none": "不能查看和修改"
+        },
+        "adminSort": {
+          "updated": "最近修改在前",
+          "created": "最近新建在前",
+          "name": "按名字",
+          "size": "从大到小"
+        },
+        "shareTtlSeconds": {
+          "3600": "1 小时",
+          "86400": "1 天",
+          "604800": "7 天",
+          "2592000": "30 天",
+          "never": "不过期"
+        }
+      },
+      "userSessionDays": "用户登录保持几天",
+      "custom-warning": "这里的代码会原样加进网页，能看到访客写的内容，请只放你信任的代码。管理页不会加载它们，写错了也能回来改。",
+      "customHead": "自定义头部",
+      "customBody": "自定义 Body",
+      "maxVersions": "每篇笔记保留几个历史版本",
+      "trashDays": "回收站保留几天"
+    },
+    "change-password": {
+      "title": "修改管理员密码",
+      "description": "所有笔记照常可用，其他设备上的管理员登录会全部失效。",
+      "current": "当前密码",
+      "submit": "修改密码",
+      "success": "管理员密码已修改",
+      "wrong-password": "当前密码不对。"
+    },
+    "site-icon": {
+      "title": "网站图标",
+      "description": "可以选任意图片，会自动缩成方形小图。刷新页面后生效。",
+      "choose": "选择图片",
+      "reset": "恢复默认",
+      "saved": "图标已保存",
+      "invalid": "这个文件不是可用的图片。"
+    },
+    "users": {
+      "title": "用户",
+      "description": "账号只用来新建笔记和分享，不能看到别人的加密笔记，也不能进入管理页。",
+      "unused": "现在还不需要登录。要让这些账号生效，请到“设置 → 安全”，把“谁能新建笔记和分享”改成“登录用户”。",
+      "add": "添加用户",
+      "created": "用户已添加",
+      "created-at": "添加时间",
+      "last-login": "最近登录",
+      "empty": "还没有用户",
+      "already-exists": "这个用户名已经有了。",
+      "invalid": "用户名只能用文字、数字和 . _ - + @。",
+      "reset-password": "重设密码",
+      "reset-description": "给“{{ username }}”设置新密码，已登录的设备要重新登录。",
+      "password-changed": "密码已重设",
+      "delete-title": "删除用户",
+      "delete-confirm": "确定删除“{{ username }}”吗？账号会立即失效，写过的笔记会保留。",
+      "change-username": "修改用户名",
+      "username-description": "下次登录管理员时使用，密码不变。",
+      "username-changed": "用户名已修改",
+      "password-missing": "需要重设密码"
+    },
+    "cleanup": {
+      "title": "清理过期内容",
+      "description": "过期的笔记和分享打不开，每小时会自动删除一次。也可以现在就删，没过期的不受影响。",
+      "submit": "立即清理",
+      "success": "已清理 {{ pads }} 篇笔记、{{ shares }} 条分享",
+      "nothing": "没有过期的内容"
+    },
+    "trash": {
+      "title": "回收站",
+      "description": "删除的笔记在这里保留 {{ days }} 天。到期自动删除的笔记不会进来。",
+      "disabled": "回收站已在设置里关闭，删除的笔记无法恢复。",
+      "empty": "回收站是空的。",
+      "deleted": "删除时间",
+      "restore": "恢复",
+      "restored": "已恢复“{{ name }}”",
+      "name-taken": "现在有一篇同名的笔记，先删除它才能恢复这一篇。",
+      "remove-title": "彻底删除",
+      "remove-confirm": "确定彻底删除“{{ name }}”和它的历史版本吗？删除后无法恢复。",
+      "clear": "清空回收站",
+      "clear-confirm": "确定彻底删除回收站里的 {{ count }} 篇笔记吗？删除后无法恢复。",
+      "more": "显示更多"
+    },
+    "logins": {
+      "title": "登录记录",
+      "description": "管理员和用户的登录情况。一小时内相同的失败会合并成一条。",
+      "empty": "还没有登录记录。",
+      "date": "时间",
+      "result": "结果",
+      "username": "用户名",
+      "ip": "IP",
+      "count": "次数",
+      "success": "登录成功",
+      "failure": "密码不对",
+      "unknown": "没有这个账号",
+      "locked": "已锁定",
+      "admin": "管理员"
+    },
+    "backup": {
+      "title": "备份",
+      "description": "包含全部笔记、一次性分享、账号和设置。开放笔记在文件里是明文，请妥善保管。",
+      "download": "下载备份",
+      "restore-title": "恢复备份",
+      "restore-description": "用文件里的内容替换这台服务器上的全部数据。恢复后，请用备份里的管理员账号登录。",
+      "choose": "选择文件",
+      "password": "管理员密码",
+      "password-title": "输入密码确认",
+      "download-description": "核对密码后就会开始下载。",
+      "restore-warning": "现有的笔记、账号和设置会全部换成“{{ file }}”里的内容。",
+      "restore-submit": "恢复",
+      "wrong-password": "密码不对。",
+      "invalid": "这不是完整的备份文件，现有数据没有改动。",
+      "too-large": "服务器前面的代理不接受这么大的文件，请调大它的上限（nginx 是 client_max_body_size）。",
+      "working": "请稍候，不要关闭页面…",
+      "downloaded": "备份已下载",
+      "restored": "已恢复，请用备份里的管理员账号登录"
+    },
+    "pagination": "第 {{ page }} / {{ pageCount }} 页，共 {{ total }} 条"
+  },
+  "calendar": {
+    "previous": "上个月",
+    "next": "下个月"
+  }
+}

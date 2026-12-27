@@ -1,0 +1,53 @@
+{
+  "name": "@enclosed/app-server",
+  "type": "module",
+  "version": "1.16.1",
+  "description": "Enclosed backend server",
+  "author": "Corentin Thomasset <corentinth@proton.me> (https://corentin.tech)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CorentinTh/enclosed"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "$npm_execpath run dev:node",
+    "build": "$npm_execpath run build:node",
+    "dev:node": "tsx --watch src/index.node.ts | pino-pretty",
+    "build:node": "esbuild --bundle src/index.node.ts --platform=node --format=cjs --outfile=dist-node/index.cjs --minify",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@corentinth/chisels": "catalog:",
+    "@enclosed/lib": "workspace:*",
+    "@hono/node-server": "^2.1.5",
+    "date-fns": "^4.0.0",
+    "hono": "^4.13.13",
+    "lodash-es": "catalog:",
+    "node-cron": "^3.0.3",
+    "pino": "^9.3.2",
+    "ulid-workers": "^2.1.0",
+    "unstorage": "^1.17.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "catalog:",
+    "@total-typescript/ts-reset": "^0.6.1",
+    "@types/lodash-es": "catalog:",
+    "@types/node": "catalog:",
+    "@types/node-cron": "^3.0.11",
+    "@vitest/coverage-v8": "catalog:",
+    "esbuild": "^0.25.0",
+    "eslint": "catalog:",
+    "pino-pretty": "^11.2.2",
+    "tsx": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

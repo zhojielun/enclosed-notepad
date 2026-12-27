@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <title>随手记 - 打开就写，可加密</title>
+
+    <meta name="title" content="随手记 - 打开就写，可加密">
+    <meta name="description" content="打开网址就能写，自动保存。设置密码后，笔记会在你的浏览器里加密。">
+ 
+    <link rel="author" href="humans.txt" />
+    <meta name="robots" content="noindex, nofollow">
+    
+    <!-- Favicon and Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <style>.sr-only {position: absolute;width: 1px;height: 1px;padding: 0;margin: -1px;overflow: hidden;clip: rect(0, 0, 0, 0);white-space: nowrap;border-width: 0;}</style>
+    <style>
+      /* Until the app is loaded. Only appears when it takes a while. */
+      @media (prefers-color-scheme: dark) { html { background: #0a0a0a; } }
+      #root:empty::before { content: ''; position: fixed; top: 40%; left: 50%; width: 22px; height: 22px; margin-left: -11px; border: 2px solid #8886; border-top-color: #888; border-radius: 50%; opacity: 0; animation: app-spin .8s linear infinite, app-appear .2s .3s forwards; }
+      @keyframes app-spin { to { transform: rotate(360deg); } }
+      @keyframes app-appear { to { opacity: 1; } }
+    </style>
+  </head>
+  <body>
+    <h1 class="sr-only">随手记 - 打开就写，可加密</h1>
+    <p class="sr-only">打开网址就能写，自动保存。设置密码后，笔记会在你的浏览器里加密。</p>
+
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+
+    <script src="/src/index.tsx" type="module"></script>
+  </body>
+</html>

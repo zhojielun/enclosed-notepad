@@ -1,0 +1,637 @@
+{
+  "app": {
+    "title": "Quick Notes",
+    "description": "Send private and secure notes"
+  },
+  "insecureContextWarning": {
+    "description": "Your connection is not secure, the app must be served over HTTPS to work properly. You won't be able to create or view notes.",
+    "learn-more": "Learn more"
+  },
+  "navbar": {
+    "new-note": "New note",
+    "github": "GitHub",
+    "language": "Language",
+    "github-repository": "GitHub repository",
+    "documentation": "Documentation",
+    "change-theme": "Change theme",
+    "menu-icon": "Menu icon",
+    "change-language": "Change language",
+    "theme": {
+      "theme": "Theme",
+      "light-mode": "Light mode",
+      "dark-mode": "Dark mode",
+      "system-mode": "System"
+    },
+    "settings": {
+      "documentation": "Documentation",
+      "report-bug": "Report a bug",
+      "logout": "Logout"
+    },
+    "notepad": "Notepad"
+  },
+  "footer": {
+    "source-code": "Source code available on",
+    "github": "GitHub",
+    "based-on": "Based on"
+  },
+  "login": {
+    "title": "Log in",
+    "description": "Log in to create notes and shares.",
+    "password": "Password",
+    "submit": "Login",
+    "errors": {
+      "unknown": "An unknown error occurred. Please try again later.",
+      "invalid-credentials": "Wrong username or password."
+    },
+    "footer": [
+      "No account?",
+      "Ask the admin for one."
+    ],
+    "username": "Username"
+  },
+  "create": {
+    "errors": {
+      "empty-note": "Please enter a note content or attach a file.",
+      "rate-limit": "You have exceeded the rate limit for creating notes. Please try again later.",
+      "too-large": "The note content and attachments are too large. Please reduce the size and try again.",
+      "unauthorized": "You are not authorized to create notes. Please login and try again.",
+      "api-not-found": "The API endpoint is not found. The server may not be configured correctly.",
+      "unknown": "An error occurred while creating the note, please try again."
+    },
+    "share": {
+      "button": "Share note",
+      "title": "Shared note",
+      "description": "Here is a note shared with you."
+    },
+    "settings": {
+      "placeholder": "Type your note here...",
+      "password": {
+        "label": "Note password",
+        "placeholder": "Password...",
+        "hide-password": "Hide password",
+        "show-password": "Show password",
+        "generate-random-password": "Generate random password"
+      },
+      "expiration": "Expiration delay",
+      "no-expiration": "The note never expires",
+      "delays": {
+        "1h": "1 hour",
+        "1d": "1 day",
+        "1w": "1 week",
+        "1m": "1 month"
+      },
+      "delete-after-reading": {
+        "label": "Delete after reading",
+        "description": "Delete the note after reading"
+      },
+      "attach-files": "Attach files",
+      "drop-files": {
+        "title": "Drop files here",
+        "description": "Drag and drop files here to attach them to the note"
+      },
+      "create": "Create note",
+      "creating": "Creating note..."
+    },
+    "success": {
+      "title": "Note created successfully",
+      "description": "Your note has been created. You can now share it using the following link.",
+      "with-deletion": "The note will be deleted after reading.",
+      "copy-link": "Copy link",
+      "copy-success": "Link copied"
+    },
+    "qr-code": {
+      "title": "Share this note on mobile",
+      "description": "You can scan this QR code to view the note on your mobile device. You can also export the QR code image to share it with others.",
+      "export": "Export QR code",
+      "download-svg": "Download as SVG",
+      "download-png": "Download as PNG",
+      "download-success": "QR code downloaded",
+      "copy-svg": "Copy SVG code",
+      "copy-success": "SVG copied to clipboard"
+    }
+  },
+  "view": {
+    "loading": "Loading note...",
+    "note-content": "Note content",
+    "assets": {
+      "download": "Download",
+      "download-all": "Download all files",
+      "heading-multiple": "{{ count }} files attached to this note",
+      "heading-single": "1 file attached to this note"
+    },
+    "request-password": {
+      "description": "This note is password protected. Please enter the password to unlock it.",
+      "form": {
+        "label": "Password",
+        "placeholder": "Note password...",
+        "unlock-button": "Unlock note",
+        "invalid": "The password you entered is invalid or the note URL is incorrect."
+      }
+    },
+    "warn-for-note-deletion": {
+      "title": "This note will be deleted",
+      "description": "This note has been configured to be deleted after reading. After displaying the note, it will be permanently deleted and cannot be recovered.",
+      "confirm": "I understand, show me the note"
+    },
+    "error": {
+      "invalid-url": {
+        "title": "Invalid note URL",
+        "description": "This note URL is invalid. Please make sure you are using the correct URL."
+      },
+      "rate-limit": {
+        "title": "Rate limit exceeded",
+        "description": "You have exceeded the rate limit for fetching notes. Please try again later."
+      },
+      "unauthorized": {
+        "title": "Unauthorized",
+        "description": "This note is private. You need to be logged in to view it.",
+        "button": "Log in"
+      },
+      "note-not-found": {
+        "title": "Note not found",
+        "description": "This note does not exist, has expired, or has been deleted."
+      },
+      "fetch-error": {
+        "title": "An error occurred",
+        "description": "An error occurred while fetching the note. Please try again later."
+      },
+      "decryption": {
+        "title": "An error occurred",
+        "description": "An error occurred while decrypting the note. The url may be invalid."
+      }
+    }
+  },
+  "copy": {
+    "label": "Copy to clipboard",
+    "success": "Copied!"
+  },
+  "pad": {
+    "content": "Note content",
+    "placeholder": "Start writing, it saves by itself.\nFor sensitive content, set a password first.",
+    "copied": "Address copied",
+    "copy-error": "Could not copy, use the address bar",
+    "change-error": "The change was not applied, please try again",
+    "delete-confirm": "Delete \"{{ name }}\"? This cannot be undone.",
+    "visibility": {
+      "open": "Open: anyone with the address can read and edit",
+      "encrypted": "Encrypted: password required"
+    },
+    "status": {
+      "new": "New",
+      "typing": "Typing…",
+      "saving": "Saving…",
+      "saved": "Saved",
+      "synced": "Updated from another device",
+      "retrying": "Not saved, retrying…",
+      "unsaved": "Not saved",
+      "deleted": "Deleted",
+      "offline": "Offline, kept on this device"
+    },
+    "menu": {
+      "label": "Menu",
+      "new": "New note",
+      "copy": "Copy address",
+      "expiration": "Expiration",
+      "lock": "Lock on this device",
+      "delete": "Delete",
+      "share": "One-time share",
+      "admin": "All notes",
+      "logout": "Log out ({{ username }})",
+      "read-link": "Read-only link",
+      "history": "History"
+    },
+    "expiration": {
+      "never": "Never",
+      "custom": "Custom…",
+      "until": "Until {{ date }}",
+      "days": "Deleted after {{ days }} day(s) without edits"
+    },
+    "password": {
+      "label": "Password",
+      "set": "Set password",
+      "change": "Change password",
+      "manage": "Password",
+      "new": "New password",
+      "confirm": "Repeat password",
+      "remove": "Remove password",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Encrypting…",
+      "description": "The note is encrypted in your browser, and opens on any device with its password.",
+      "success": "Password saved",
+      "removed": "Password removed, the note is open",
+      "remove-confirm": "Without password, anyone with the address can read and edit this note.",
+      "too-short": "Use at least {{ length }} characters.",
+      "too-long": "This password is too long.",
+      "mismatch": "The passwords are different.",
+      "error": "The password was not changed, please try again.",
+      "admin-required": "Open the admin page and set the admin password first.",
+      "https-required": "Encryption only works over HTTPS or on localhost.",
+      "keep": "Keep password"
+    },
+    "unlock": {
+      "title": "This note is encrypted",
+      "description": "It is decrypted in your browser, the password is not sent to the server.",
+      "remember": "Remember on this device",
+      "submit": "Open",
+      "loading": "Opening…",
+      "wrong-password": "Wrong password.",
+      "too-many-attempts": "Too many attempts, try again later.",
+      "error": "Could not open the note, please try again.",
+      "remember-days": "Remember on this device for {{ days }} day(s)"
+    },
+    "unreachable": {
+      "title": "The server cannot be reached",
+      "description": "Check your connection and try again.",
+      "retry": "Retry"
+    },
+    "notices": {
+      "conflict": "This note was also changed elsewhere. Which version do you want to keep?",
+      "keep-mine": "Keep mine",
+      "keep-theirs": "Use the other one",
+      "locked-elsewhere": "The password was changed elsewhere, your latest edits are not saved. Copy them before reopening the note.",
+      "reopen": "Reopen",
+      "login-required": "Log in to create notes, what you write here will not be saved.",
+      "login": "Log in",
+      "too-large": "This note is too long to be saved, shorten it.",
+      "deleted-elsewhere": "This note was deleted or has expired. Editing it creates it again.",
+      "banned": "Your IP address is restricted, nothing can be saved. Copy your text first.",
+      "admin-only": "Only the admin can create notes, what you write here will not be saved.",
+      "admin-login": "Admin login",
+      "password-required": "New notes are only saved once they have a password.",
+      "sharing-disabled": "One-time shares are disabled."
+    },
+    "loading": "Opening…",
+    "custom-expiration": {
+      "title": "Custom expiration",
+      "description": "The note will be deleted on {{ date }}, even if it is edited in the meantime.",
+      "time": "Time",
+      "no-time": "Enter a time.",
+      "past": "Choose a time in the future.",
+      "success": "Expiration saved"
+    },
+    "forbidden": {
+      "title": "Cannot open",
+      "description": "Your IP address is restricted and cannot read notes."
+    },
+    "delete-dialog": {
+      "title": "Delete note",
+      "cancel": "Cancel"
+    },
+    "trash-confirm": "Delete “{{ name }}”? The admin can restore it for {{ days }} day(s).",
+    "history": {
+      "title": "History",
+      "description": "A version is kept about every 5 minutes while writing. Restoring one can be undone from here.",
+      "empty": "No earlier version yet.",
+      "select": "Choose a version to see it.",
+      "loading": "Opening…",
+      "error": "Could not open this version.",
+      "load-error": "Could not read the history.",
+      "restore": "Restore this version",
+      "restored": "Version restored",
+      "restore-error": "The current text is not saved yet, try again once it is.",
+      "close": "Close",
+      "empty-content": "Empty"
+    },
+    "read-link": {
+      "title": "Read-only link",
+      "description": "Whoever has this link sees the note and its later changes, without being able to edit it.",
+      "encrypted": "The link contains the key: this note opens without its password. Changing the password disables the link.",
+      "open": "This note is open: anyone who knows its own address can still edit it.",
+      "create": "Create a link",
+      "copy": "Copy",
+      "copied": "Link copied",
+      "remove": "Disable the link",
+      "removed": "Link disabled",
+      "error": "It did not work, please try again.",
+      "close": "Close",
+      "url": "Address"
+    },
+    "read": {
+      "badge": "Read-only",
+      "missing-title": "This link no longer works",
+      "missing": "The note was deleted, or the link was disabled.",
+      "key-title": "This link is incomplete",
+      "key": "The part after the # is missing or wrong. Ask for the whole link again."
+    }
+  },
+  "admin": {
+    "title": "All notes",
+    "loading": "Please wait…",
+    "logout": "Log out",
+    "never": "Never",
+    "yes": "Yes",
+    "no": "No",
+    "delete": "Delete",
+    "setup": {
+      "title": "Create the admin account",
+      "description": "The first account is the admin: it gives access to every note and password. If you lose the password, protected notes can still be opened with their own.",
+      "code": "Setup code (in the server logs)",
+      "submit": "Save"
+    },
+    "login": {
+      "title": "Admin",
+      "description": "Log in with the admin account to see all the notes."
+    },
+    "columns": {
+      "name": "Name",
+      "password": "Password",
+      "updated": "Edited",
+      "size": "Size",
+      "expiration": "Expires",
+      "actions": "Actions",
+      "content": "Content",
+      "ip": "Created by"
+    },
+    "pads": {
+      "title": "Notes",
+      "search": "Search by name",
+      "empty": "No notes yet.",
+      "no-match": "No note with this name.",
+      "no-password": "None",
+      "unknown-password": "Unknown",
+      "show-password": "Show password",
+      "hide-password": "Hide password",
+      "no-preview": "Shown after the next edit",
+      "empty-content": "Empty",
+      "unknown-ip": "Unknown",
+      "only-ip": "Only {{ range }}",
+      "page": "Page {{ page }} of {{ pageCount }}, {{ total }} notes",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "shares": {
+      "title": "One-time shares",
+      "description": "Their content cannot be read here: the key is only in the link.",
+      "empty": "No shares.",
+      "delete-after-reading": "Deleted once read",
+      "delete-confirm": "Delete this share? Its link will stop working. This cannot be undone.",
+      "delete-title": "Delete share"
+    },
+    "errors": {
+      "wrong-setup-code": "Wrong setup code.",
+      "already-configured": "The admin password is already set, reload the page.",
+      "too-many-attempts": "Too many attempts, try again later.",
+      "unreadable": "This password cannot be read.",
+      "unknown": "Something went wrong, please try again."
+    },
+    "access": {
+      "title": "IP addresses",
+      "your-ip": "Your IP address: {{ ip }}",
+      "proxy-warning": "This is a private address. If you are not on the same network as the server, it is behind a proxy: make it send X-Forwarded-For (see the README), otherwise all the visitors share this address. Private addresses are never banned automatically.",
+      "ban-title": "Banned addresses",
+      "ban-description": "They cannot create notes nor one-time shares. What they can do with existing notes is in the settings. A single address is banned with its network, whose size is in the settings (IPv4 /{{ ipv4 }}, IPv6 /{{ ipv6 }}).",
+      "range": "IP address",
+      "range-placeholder": "1.2.3.4, 1.2.3.0/24 or 2001:db8::1",
+      "duration": "Duration",
+      "durations": {
+        "forever": "Permanent",
+        "1h": "1 hour",
+        "1d": "1 day",
+        "1w": "7 days",
+        "1m": "30 days"
+      },
+      "ban": "Ban",
+      "banned": "{{ range }} is banned",
+      "unban": "Unban",
+      "is-banned": "Banned",
+      "invalid-range": "This is not a valid address, or the range is too large.",
+      "no-bans": "No banned address.",
+      "reason": "Reason",
+      "reasons": {
+        "manual": "Manual",
+        "auto": "Too many creations"
+      },
+      "since": "Since",
+      "until": "Until",
+      "creators-title": "Who created notes",
+      "pad-count": "Notes",
+      "last-creation": "Last creation",
+      "show-pads": "Show notes"
+    },
+    "settings": {
+      "title": "Settings",
+      "save": "Save",
+      "saved": "Settings saved",
+      "unsaved": "Unsaved changes",
+      "sections": {
+        "writing": "Writing",
+        "notes": "Notes",
+        "security": "Security",
+        "ip": "IP bans",
+        "admin": "Admin page",
+        "site": "Site and shares",
+        "custom": "Custom code",
+        "backup": "Backup"
+      },
+      "editorMargin": "Space on both sides of the text (pixels)",
+      "editorMaxWidth": "Maximum text width (pixels)",
+      "editorFontSize": "Font size (pixels)",
+      "editorLineHeight": "Line height",
+      "editorPlaceholder": "Text shown in empty notes",
+      "defaultTtlDays": "Days new notes are kept by default",
+      "ttlOptionsDays": "Days proposed in the expiration menu",
+      "randomNameLength": "Length of random names",
+      "homePadName": "Note opened by the home page",
+      "maxContentLength": "Maximum length of a note (characters)",
+      "saveDelayMs": "Save after a pause of (milliseconds)",
+      "pollIntervalSeconds": "Check changes from other devices every (seconds)",
+      "creationAccess": "Who can create notes and shares",
+      "isPasswordRequired": "New notes need a password",
+      "minPasswordLength": "Minimum length of note passwords",
+      "maxFailedAttempts": "Wrong passwords allowed",
+      "failedAttemptsWindowMinutes": "Period for wrong passwords (minutes)",
+      "rememberDays": "Days notes are remembered on a device",
+      "autoLockMinutes": "Lock after inactivity (minutes)",
+      "isAutoBanEnabled": "Ban automatically",
+      "autoBanMaxCreations": "Creations allowed",
+      "autoBanWindowMinutes": "Period (minutes)",
+      "autoBanDurationMinutes": "Ban duration (minutes)",
+      "ipv4PrefixLength": "IPv4 network size (prefix length)",
+      "ipv6PrefixLength": "IPv6 network size (prefix length)",
+      "bannedIpAccess": "Existing notes, for banned addresses",
+      "allowedIpRanges": "Addresses never banned (one per line)",
+      "adminPageSize": "Notes per page",
+      "adminSort": "Default order",
+      "previewLength": "Preview length (characters)",
+      "adminSessionHours": "Admin session duration (hours)",
+      "siteName": "Site name",
+      "siteDescription": "Site description",
+      "isSharingEnabled": "Allow one-time shares",
+      "shareTtlSeconds": "Default expiration of shares",
+      "isShareDeletedAfterReading": "Delete shares after reading by default",
+      "isShareNoExpirationAllowed": "Allow shares that never expire",
+      "maxShareSizeMb": "Maximum size of a share (MB)",
+      "hints": {
+        "editorMaxWidth": "When empty, the text follows the width of the browser. Otherwise it is centered.",
+        "editorLineHeight": "From 1 to 3, higher means more space between lines.",
+        "defaultTtlDays": "Counted from the last edit, and can be changed for each note. Existing notes are not affected.",
+        "ttlOptionsDays": "Separated by commas, up to 10, from 1 to 365 days. Never and custom are always proposed.",
+        "randomNameLength": "Longer names are harder to guess.",
+        "homePadName": "The name of a note. When empty, a new note is created each time. The new note buttons always create one.",
+        "maxContentLength": "For protected notes this is the encrypted length, about 1.4 times the text, more for non-Latin scripts.",
+        "creationAccess": "Logged in users are the accounts added in Users. In any case, everyone can open and edit the existing open notes.",
+        "isPasswordRequired": "The text is not sent to the server before the password is set. Existing open notes are not affected, and the command line can no longer create notes.",
+        "minPasswordLength": "Applies to new passwords, the existing ones keep working. Short passwords are easy to guess.",
+        "failedAttemptsWindowMinutes": "After too many wrong passwords in this period, one has to wait. Logins are stricter: the first lock lasts 15 minutes, then twice as long each time, up to a day.",
+        "autoLockMinutes": "Only for notes opened with their password, not for the remembered ones nor the ones you open as admin.",
+        "isAutoBanEnabled": "An address creating more notes and shares than the limit within the period cannot create any for a while. This does not apply when you are logged in as admin.",
+        "ipv6PrefixLength": "The smaller the number, the more addresses are counted and banned together. IPv4: 32 is a single address, 24 is all of 1.2.3.x. IPv6: 64 is usually one household.",
+        "allowedIpRanges": "IPv4, IPv6 and ranges. Neither automatic nor manual bans apply to them.",
+        "previewLength": "Long previews are cut in the list, hover them to see everything. For protected notes, longer previews appear after the next edit.",
+        "adminSessionHours": "Applies from the next login.",
+        "siteDescription": "Shown in the title of the browser tab. The name and description change after reloading the page.",
+        "isSharingEnabled": "When disabled, no share can be created. The existing links keep working.",
+        "maxShareSizeMb": "With its files, once encrypted, which is about 1.4 times the original size. Behind nginx, client_max_body_size must be at least as large.",
+        "userSessionDays": "Applies from the next login.",
+        "customHead": "HTML, CSS or JavaScript added to the head of the pages. CSS goes in <style>, JavaScript in <script>. Applies after reloading the page.",
+        "customBody": "Added at the bottom of the pages, in the same format.",
+        "maxVersions": "The oldest ones get spaced out first. 0 keeps none.",
+        "trashDays": "0 deletes notes at once, without any way to restore them, and empties the trash."
+      },
+      "empty": {
+        "editorMaxWidth": "Browser width",
+        "defaultTtlDays": "Forever",
+        "rememberDays": "Forever",
+        "autoLockMinutes": "Never",
+        "homePadName": "New note",
+        "siteName": "随手记",
+        "siteDescription": "打开就写，可加密"
+      },
+      "invalid": {
+        "ttlOptionsDays": "Enter up to 10 whole numbers from 1 to 365.",
+        "homePadName": "Only letters, digits, - and _, and not a reserved name.",
+        "allowedIpRanges": "One of the addresses never banned is invalid, or its range is too large."
+      },
+      "options": {
+        "creationAccess": {
+          "everyone": "Everyone",
+          "users": "Logged in users",
+          "admin": "Only the admin"
+        },
+        "bannedIpAccess": {
+          "edit": "Read and edit",
+          "read": "Read only",
+          "none": "No access"
+        },
+        "adminSort": {
+          "updated": "Last edited first",
+          "created": "Newest first",
+          "name": "By name",
+          "size": "Largest first"
+        },
+        "shareTtlSeconds": {
+          "3600": "1 hour",
+          "86400": "1 day",
+          "604800": "7 days",
+          "2592000": "30 days",
+          "never": "Never"
+        }
+      },
+      "userSessionDays": "Days users stay logged in",
+      "custom-warning": "This code is added to the pages as is and can see what visitors write: only use code you trust. The admin page does not load it, so mistakes can be fixed.",
+      "customHead": "Custom head",
+      "customBody": "Custom body",
+      "maxVersions": "Earlier versions kept for each note",
+      "trashDays": "Days in the trash"
+    },
+    "change-password": {
+      "title": "Change the admin password",
+      "description": "All the notes stay available. The admin gets logged out on the other devices.",
+      "current": "Current password",
+      "submit": "Change password",
+      "success": "Admin password changed",
+      "wrong-password": "The current password is wrong."
+    },
+    "site-icon": {
+      "title": "Site icon",
+      "description": "Any image, it becomes a small square one. Visible after reloading the page.",
+      "choose": "Choose an image",
+      "reset": "Back to default",
+      "saved": "Icon saved",
+      "invalid": "This file is not a usable image."
+    },
+    "users": {
+      "title": "Users",
+      "description": "Accounts only allow creating notes and shares. They cannot read the protected notes of others nor open the admin page.",
+      "unused": "No login is needed for now. To use these accounts, set “Who can create notes and shares” to “Logged in users” in Settings → Security.",
+      "add": "Add user",
+      "created": "User added",
+      "created-at": "Added",
+      "last-login": "Last login",
+      "empty": "No users yet",
+      "already-exists": "This username is already taken.",
+      "invalid": "Usernames can only have letters, digits and . _ - + @.",
+      "reset-password": "Reset password",
+      "reset-description": "Set a new password for “{{ username }}”, who will have to log in again.",
+      "password-changed": "Password changed",
+      "delete-title": "Delete user",
+      "delete-confirm": "Delete “{{ username }}”? The account stops working at once, its notes are kept.",
+      "change-username": "Change username",
+      "username-description": "Used for the next admin login, the password stays the same.",
+      "username-changed": "Username changed",
+      "password-missing": "Needs a new password"
+    },
+    "cleanup": {
+      "title": "Delete expired content",
+      "description": "Expired notes and shares cannot be opened, and are deleted every hour. You can also delete them now, the others are not affected.",
+      "submit": "Delete now",
+      "success": "Deleted {{ pads }} notes and {{ shares }} shares",
+      "nothing": "Nothing has expired"
+    },
+    "trash": {
+      "title": "Trash",
+      "description": "Deleted notes stay here for {{ days }} day(s). Expired notes do not come here.",
+      "disabled": "The trash is disabled in the settings: deleted notes cannot be restored.",
+      "empty": "The trash is empty.",
+      "deleted": "Deleted",
+      "restore": "Restore",
+      "restored": "“{{ name }}” is restored",
+      "name-taken": "There is now another note with this name. Delete it first to restore this one.",
+      "remove-title": "Delete permanently",
+      "remove-confirm": "Delete “{{ name }}” and its history permanently? This cannot be undone.",
+      "clear": "Empty the trash",
+      "clear-confirm": "Delete the {{ count }} notes of the trash permanently? This cannot be undone.",
+      "more": "Show more"
+    },
+    "logins": {
+      "title": "Logins",
+      "description": "Logins of the admin and the users. Similar failures within an hour are grouped.",
+      "empty": "No login yet.",
+      "date": "Time",
+      "result": "Result",
+      "username": "Username",
+      "ip": "IP",
+      "count": "Attempts",
+      "success": "Logged in",
+      "failure": "Wrong password",
+      "unknown": "No such account",
+      "locked": "locked",
+      "admin": "admin"
+    },
+    "backup": {
+      "title": "Backup",
+      "description": "Contains all the notes, one-time shares, accounts and settings. Open notes are readable in the file, keep it safe.",
+      "download": "Download a backup",
+      "restore-title": "Restore a backup",
+      "restore-description": "Replaces everything on this server with the content of the file. Then log in with the admin account of the backup.",
+      "choose": "Choose a file",
+      "password": "Admin password",
+      "password-title": "Confirm with your password",
+      "download-description": "The backup can be downloaded once your password is checked.",
+      "restore-warning": "All the current notes, accounts and settings are replaced by those of “{{ file }}”.",
+      "restore-submit": "Restore",
+      "wrong-password": "Wrong password.",
+      "invalid": "This file is not a complete backup, nothing was changed.",
+      "too-large": "The proxy in front of the server refuses such a large file: raise its limit (client_max_body_size in nginx).",
+      "working": "Please wait, do not close this page…",
+      "downloaded": "Backup downloaded",
+      "restored": "Backup restored, log in with its admin account"
+    },
+    "pagination": "Page {{ page }} of {{ pageCount }}, {{ total }} entries"
+  },
+  "calendar": {
+    "previous": "Previous month",
+    "next": "Next month"
+  }
+}

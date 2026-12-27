@@ -1,0 +1,13 @@
+services:
+  notepad:
+    image: ghcr.io/zhojielun/enclosed-notepad:latest
+    # To build it from the sources instead
+    # build: .
+    ports:
+      - 8787:8787
+    volumes:
+      - notepad-data:/app/.data
+    restart: unless-stopped
+
+volumes:
+  notepad-data:
