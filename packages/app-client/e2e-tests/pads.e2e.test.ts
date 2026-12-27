@@ -1016,6 +1016,13 @@ test('the logins, the bans and the creators are listed 50 at a time', async ({ p
   await page.getByTestId('admin-logins-next-page').click();
   await expect(logins.first()).not.toHaveText(firstRow!);
 
+  // Another period starts from its first page
+  const filtered = page.waitForResponse(response => response.url().endsWith('/api/admin/logins?page=1&withinHours=1'));
+  await page.getByTestId('admin-logins-period').selectOption({ index: 1 });
+  expect((await filtered).status()).toBe(200);
+  await expect(logins).toHaveCount(50);
+  await expect(logins.first()).toHaveText(firstRow!);
+
   await page.getByTestId('admin-tab-access').click();
   const bans = page.getByTestId('admin-ban');
   const creators = page.getByTestId('admin-creator');

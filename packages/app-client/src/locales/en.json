@@ -596,8 +596,17 @@
     },
     "logins": {
       "title": "Logins",
-      "description": "Logins of the admin and the users. Similar failures within an hour are grouped.",
+      "description": "Logins of the admin and the users. Similar ones within an hour are grouped, with the time of the last one.",
       "empty": "No login yet.",
+      "empty-period": "No login in this period.",
+      "period": "Period",
+      "periods": {
+        "all": "All time",
+        "1h": "Last hour",
+        "1d": "Last day",
+        "1w": "Last week",
+        "1m": "Last month"
+      },
       "date": "Time",
       "result": "Result",
       "username": "Username",

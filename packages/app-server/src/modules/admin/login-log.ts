@@ -1,7 +1,7 @@
 import type { Storage } from '../storage/storage.types';
 import { createKeyedMutex } from '../shared/concurrency/mutex';
 
-export { createLoginLog };
+export { createLoginLog, groupEntries };
 
 const KEY = 'admin:login-log';
 // Counted apart, for an attack not to hide who logged in
@@ -23,24 +23,46 @@ type Entry = {
 
 export type LoginLog = ReturnType<typeof createLoginLog>;
 
+// From the last to the first. An entry joins the similar one that follows it by less than an hour.
+function groupEntries({ entries }: { entries: Entry[] }) {
+  const groups: Entry[] = [];
+  const lastGroups = new Map<string, Entry>();
+
+  for (const entry of entries) {
+    const key = JSON.stringify([entry.result, entry.username, entry.isAdmin, entry.ip]);
+    const group = lastGroups.get(key);
+
+    if (group && new Date(group.date).getTime() - new Date(entry.date).getTime() < GROUPED_WITHIN_MS) {
+      group.count += entry.count;
+      group.isLocked ||= entry.isLocked;
+    } else {
+      const newGroup = { ...entry };
+      groups.push(newGroup);
+      lastGroups.set(key, newGroup);
+    }
+  }
+
+  return { entries: groups };
+}
+
 function createLoginLog({ storage }: { storage: Storage }) {
   const mutex = createKeyedMutex();
 
-  const getEntries = async () => ({ entries: await storage.getItem<Entry[]>(KEY) ?? [] });
+  const getEntries = async () => groupEntries({ entries: await storage.getItem<Entry[]>(KEY) ?? [] });
 
   return {
-    getEntries,
+    async getEntries({ withinHours, now = new Date() }: { withinHours?: number; now?: Date } = {}) {
+      const { entries } = await getEntries();
+
+      return { entries: withinHours === undefined ? entries : entries.filter(({ date }) => now.getTime() - new Date(date).getTime() < withinHours * 60 * 60_000) };
+    },
 
     async add({ now = new Date(), ...attempt }: Omit<Entry, 'date' | 'count'> & { now?: Date }) {
       await mutex.runExclusive({
         key: 'log',
         task: async () => {
           const { entries } = await getEntries();
-          const similar = attempt.result === 'success'
-            ? undefined
-            : entries.find(({ result, username, ip, date }) => result === 'failure' && username === attempt.username && ip === attempt.ip && now.getTime() - new Date(date).getTime() < GROUPED_WITHIN_MS);
-          const entry = { ...attempt, isLocked: attempt.isLocked || Boolean(similar?.isLocked), date: now.toISOString(), count: (similar?.count ?? 0) + 1 };
-          const newEntries = [entry, ...entries.filter(entry => entry !== similar)];
+          const { entries: newEntries } = groupEntries({ entries: [{ ...attempt, date: now.toISOString(), count: 1 }, ...entries] });
           const counts = { success: 0, failure: 0 };
 
           await storage.setItem(KEY, newEntries.filter(({ result }) => ++counts[result] <= MAX_ENTRIES[result]));

@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { omit } from 'lodash-es';
 import { afterEach, describe, expect, test } from 'vitest';
+import { createLoginLog } from '../admin/login-log';
 import { getConfig } from '../app/config/config';
 import { createServer } from '../app/server';
 import { createMemoryStorage } from '../storage/factories/memory.storage';
@@ -255,6 +256,43 @@ describe('login log', () => {
       { result: 'failure', username: 'Boss', isAdmin: true, ip: '2.2.2.2', isLocked: false, count: 2 },
       { result: 'success', username: 'Boss', isAdmin: true, ip: '1.1.1.1', isLocked: false, count: 1 },
     ]);
+  });
+});
+
+describe('login log entries', () => {
+  const attempt = { result: 'success', username: 'Boss', isAdmin: true, ip: '1.1.1.1', isLocked: false } as const;
+  const at = (time: string) => new Date(`2026-01-02T${time}:00.000Z`);
+
+  test('similar logins within an hour are a single entry, also those stored separately before', async () => {
+    const { storage } = createMemoryStorage();
+    await storage.setItem('admin:login-log', ['09:30', '09:20', '07:00'].map(time => ({ ...attempt, date: at(time).toISOString(), count: 1 })));
+    const loginLog = createLoginLog({ storage });
+    const list = async () => (await loginLog.getEntries()).entries.map(({ date, ip, result, count }) => [date.slice(11, 16), ip, result, count]);
+    expect(await list()).to.eql([['09:30', '1.1.1.1', 'success', 2], ['07:00', '1.1.1.1', 'success', 1]]);
+
+    await loginLog.add({ ...attempt, now: at('10:00') });
+    await loginLog.add({ ...attempt, ip: '2.2.2.2', now: at('10:01') });
+    await loginLog.add({ ...attempt, result: 'failure', now: at('10:02') });
+    await loginLog.add({ ...attempt, now: at('11:30') });
+    expect(await list()).to.eql([
+      ['11:30', '1.1.1.1', 'success', 1],
+      ['10:02', '1.1.1.1', 'failure', 1],
+      ['10:01', '2.2.2.2', 'success', 1],
+      ['10:00', '1.1.1.1', 'success', 3],
+      ['07:00', '1.1.1.1', 'success', 1],
+    ]);
+  });
+
+  test('the log can be limited to the last hours', async () => {
+    const loginLog = createLoginLog({ storage: createMemoryStorage().storage });
+    await loginLog.add({ ...attempt, now: at('01:00') });
+    await loginLog.add({ ...attempt, now: at('09:30') });
+    const count = async (withinHours?: number) => (await loginLog.getEntries({ withinHours, now: at('10:00') })).entries.length;
+    expect([await count(1), await count(8), await count(24), await count()]).to.eql([1, 1, 2, 2]);
+
+    const { call, admin } = await setup();
+    expect((await call('GET', '/api/admin/logins?withinHours=1', admin)).data.total).to.eql(1);
+    expect((await call('GET', '/api/admin/logins?withinHours=0', admin)).status).to.eql(400);
   });
 });
 

@@ -166,8 +166,8 @@ export async function emptyTrash({ token }: { token: string }) {
   await apiClient({ path: '/api/admin/trash', method: 'DELETE', headers: buildHeaders(token) });
 }
 
-export async function fetchLogins({ token, page }: { token: string; page: number }) {
-  return apiClient<{ entries: LoginAttempt[]; total: number; pageSize: number }>({ path: `/api/admin/logins?page=${page}`, method: 'GET', headers: buildHeaders(token) });
+export async function fetchLogins({ token, page, withinHours }: { token: string; page: number; withinHours: number | null }) {
+  return apiClient<{ entries: LoginAttempt[]; total: number; pageSize: number }>({ path: `/api/admin/logins?page=${page}${withinHours === null ? '' : `&withinHours=${withinHours}`}`, method: 'GET', headers: buildHeaders(token) });
 }
 
 // Both need the token derived from the admin password, on top of the session

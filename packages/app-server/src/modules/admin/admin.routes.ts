@@ -383,10 +383,13 @@ function registerAdminRoutes({
   app.get(
     '/api/admin/logins',
     adminMiddleware,
-    validateQuery(z.object({ page: z.coerce.number().int().min(1).optional().default(1) })),
+    validateQuery(z.object({
+      page: z.coerce.number().int().min(1).optional().default(1),
+      withinHours: z.coerce.number().int().min(1).optional(),
+    })),
     async (context) => {
-      const { page } = context.req.valid('query');
-      const { entries } = await loginLog.getEntries();
+      const { page, withinHours } = context.req.valid('query');
+      const { entries } = await loginLog.getEntries({ withinHours });
 
       return context.json({
         entries: entries.slice((page - 1) * LIST_PAGE_SIZE, page * LIST_PAGE_SIZE),
